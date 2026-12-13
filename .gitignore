@@ -1,0 +1,4 @@
+config.php
+includes/mail-config.php
+includes/exam/config.php
+admin/config.php

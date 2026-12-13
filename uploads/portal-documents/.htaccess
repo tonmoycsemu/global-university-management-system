@@ -1,0 +1,7 @@
+# Applicant documents: served only through portal/api.php and the admin pages
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Deny from all
+</IfModule>

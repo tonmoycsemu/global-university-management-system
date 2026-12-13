@@ -1,0 +1,8 @@
+# Admin pages get their own session cookie, separate from the student site and portal.
+# Without this, logging in or out on one side logged out the other side.
+<IfModule mod_php.c>
+    php_value session.name NX_ADMIN
+</IfModule>
+<IfModule mod_php7.c>
+    php_value session.name NX_ADMIN
+</IfModule>
